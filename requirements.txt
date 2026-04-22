@@ -1,0 +1,7 @@
+gradio
+facenet-pytorch
+torch
+torchvision
+opencv-python-headless
+numpy
+Pillow
